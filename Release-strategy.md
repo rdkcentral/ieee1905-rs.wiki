@@ -1,4 +1,4 @@
-## Release strategy using cargo-release
+## Release strategy to cut release in main
 ### Description
 Consistent bump across the workspace: updates the version in all relevant Cargo.toml files and refreshes Cargo.lock.
 
