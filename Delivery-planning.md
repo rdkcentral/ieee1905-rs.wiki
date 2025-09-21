@@ -1,2 +1,2 @@
-Welcome to the ieee1905-rs wiki!
-![alt]((docs/planning/delivery_diagram/delivery.jpg))
+## Delivery plan
+![alt](https://github.com/rdkcentral/ieee1905-rs/blob/main/docs/planning/delivery_diagram/delivery.jpg)
